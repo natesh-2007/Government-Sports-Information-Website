@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministry of Youth Affairs & Sports | Government of India</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fa;
+            color: #222;
+        }
+
+
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+
+        .hero {
+            min-height: 100vh;
+            background:
+                linear-gradient(to right, rgba(0, 0, 0, .7), rgba(0, 0, 0, .3)),
+                url("https://images.unsplash.com/photo-1521412644187-c49fa049e84d");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 60px;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+        }
+
+        .hero-content p {
+            margin: 20px 0;
+        }
+
+        .hero-content a {
+            background: #ff9933;
+            padding: 12px 28px;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+
+        .stats-box {
+            max-width: 1000px;
+            margin: -80px auto 60px;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .stat-item i {
+            font-size: 2.2rem;
+            color: #ff9933;
+            margin-bottom: 10px;
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            color: #0b3d91;
+        }
+
+        .stat-item p {
+            color: #555;
+        }
+
+
+        .section {
+            padding: 80px 60px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            height: 220px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            color: white;
+        }
+
+        .card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .55);
+        }
+
+        .card-content {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            z-index: 2;
+        }
+
+
+        .light-section {
+            background: white;
+        }
+
+        .scheme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .scheme {
+            background: #f8f9fc;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .scheme i {
+            font-size: 2rem;
+            color: #ff9933;
+        }
+
+
+        footer {
+            background: #6f7887;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+
+        @media(max-width:768px) {
+            nav {
+                padding: 20px
+            }
+
+            .hero {
+                padding: 0 20px
+            }
+
+            .hero-content h1 {
+                font-size: 2.2rem
+            }
+
+            .section {
+                padding: 60px 20px
+            }
+
+            .stats-row {
+                flex-direction: column;
+                gap: 25px
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact us.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Empowering Youth<br>Building Sporting Excellence</h1>
+            <p>The Ministry of Youth Affairs & Sports promotes youth development, fitness, and sporting excellence
+                across India.</p>
+        </div>
+    </section>
+
+
+    <div class="stats-box">
+        <div class="stats-row">
+            <div class="stat-item">
+                <i class="fas fa-medal"></i>
+                <h3>120+</h3>
+                <p>Olympic Medals</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-running"></i>
+                <h3>5,000+</h3>
+                <p>Athletes Trained</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-building"></i>
+                <h3>350</h3>
+                <p>Sports Centers</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">Key Focus Areas</h2>
+        <div class="card-grid">
+
+            <div class="card"
+                style="background:url('https://www.cheggindia.com/wp-content/uploads/2025/01/gk-226301-importance-of-sports-v2-1024x683.jpg') center/cover">
+                <div class="card-content">
+                    <h3>Youth Development</h3>
+                    <p>Leadership & skill building</p>
+                </div>
+            </div>
+
+            <div class="card"
+                style="background:url('https://images.unsplash.com/photo-1546519638-68e109498ffc') center/cover">
+                <div class="card-content">
+                    <h3>Elite Sports</h3>
+                    <p>High-performance support</p>
+                </div>
+            </div>
+
+            <div class="card"
+                style="background:url('https://static.vecteezy.com/system/resources/thumbnails/045/658/844/small/athlete-sport-design-illustration-art-vector.jpg') center/cover">
+                <div class="card-content">
+                    <h3>Grassroots Programs</h3>
+                    <p>Talent identification</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Ministry of Youth Affairs & Sports, Government of India</p>
+        <p>Academic Project | Designed by Student</p>
+    </footer>
+
+</body>
+
+</html>

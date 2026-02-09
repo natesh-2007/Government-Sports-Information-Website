@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Basketball Excellence Centre</title>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      color: #222;
+    }
+
+    .hero {
+      height: 430px;
+      margin: 30px;
+      border-radius: 25px;
+      background:
+        linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+        url("https://media.wired.com/photos/6882789913cec3f5361b5c29/3:2/w_2560%2Cc_limit/Summer%2520League%25204.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      max-width: 600px;
+    }
+
+    .about {
+      padding: 40px 120px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .cards {
+      background: #3b4f7b;
+      color: white;
+      display: flex;
+      gap: 20px;
+      padding: 30px 60px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .card.dark {
+      background: #2d3e66;
+    }
+
+    .card.orange {
+      background: #f97316;
+    }
+
+    .card.light {
+      background: #7790c5;
+    }
+
+    .card h2 {
+      font-size: 36px;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: #b59292;
+      padding: 40px;
+      margin: 30px 60px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .stats h2 {
+      color: #231f1c;
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .service-card {
+      flex: 1;
+      background: #6eb5b7;
+      padding: 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .achievements {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .achievement-card {
+      flex: 1;
+      background: #92c0eb;
+      padding: 30px;
+      border-radius: 20px;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .achievement-card h3 {
+      color: #5a4636;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width:768px) {
+      .hero {
+        height: auto;
+        padding: 30px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .about {
+        padding: 30px 20px;
+      }
+
+      .cards,
+      .stats,
+      .services,
+      .achievements {
+        flex-direction: column;
+        padding: 20px;
+        margin: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div>
+      <h1>Unleash Your Inner Champion.<br>Play for India.</h1>
+      <p>
+        Under the Ministry of Youth Affairs & Sports, Government of India.
+        Developing world-class basketball players for global competition.
+      </p>
+    </div>
+  </section>
+
+  <section class="about">
+    <p>
+      The National Basketball Excellence Centre is dedicated to developing
+      basketball talent across India. From grassroots programs to elite
+      performance pathways, we prepare athletes for national and
+      international success.
+    </p>
+  </section>
+
+  <section class="cards">
+    <div class="card dark">
+      <h3>International Courts</h3>
+      <p>FIBA-approved indoor courts with high-performance flooring.</p>
+    </div>
+
+    <div class="card orange">
+      <h3>Elite Coaching</h3>
+      <p>FIBA-certified coaches and international exposure programs.</p>
+    </div>
+
+    <div class="card light">
+      <h2>120+</h2>
+      <p>International Medals</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div>
+      <h2>22,000+</h2>
+      <p>Training Hours</p>
+    </div>
+    <div>
+      <h2>94%</h2>
+      <p>Player Retention</p>
+    </div>
+    <div>
+      <h2>2,500+</h2>
+      <p>Registered Players</p>
+    </div>
+    <div>
+      <h2>85+</h2>
+      <p>National Events</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Our Programs</h3>
+      <p>
+        Khelo India youth development, SAI residential academies,
+        elite performance programs, and Olympic preparation pathways.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Elite Performance</h3>
+      <p>Advanced skill, tactical, and physical training.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Sports Science</h3>
+      <p>Strength, conditioning, injury prevention & recovery.</p>
+    </div>
+  </section>
+
+  <section class="achievements">
+    <div class="achievement-card">
+      <h3>🏆 Asian Level Success</h3>
+      <p>Strong performances at Asian Basketball Championships.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🥇 Youth Championships</h3>
+      <p>Multiple medals at FIBA Asia Youth tournaments.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🇮🇳 National Dominance</h3>
+      <p>Consistent podium finishes at Senior & Junior Nationals.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Ministry of Youth Affairs & Sports | National Basketball Excellence Centre</p>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      $(".service-card, .achievement-card").click(function () {
+        alert("More details coming soon!");
+      });
+    });
+  </script>
+
+</body>
+
+</html>

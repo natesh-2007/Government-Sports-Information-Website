@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Badminton Excellence Centre</title>
+
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      color: #222;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #fff;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      background: #0b5ed7;
+      color: white;
+    }
+
+    .btn.dark {
+      background: #000;
+    }
+
+
+    .hero {
+      height: 430px;
+      margin: 30px;
+      border-radius: 25px;
+      background:
+        linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://t4.ftcdn.net/jpg/03/08/07/57/360_F_308075782_n2CmkdBKAqF956PUbTKhIg8D2yTws1iW.jpg");
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+
+
+    .about {
+      padding: 40px 120px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px 60px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .card.dark {
+      background: #435a90;
+      color: white;
+    }
+
+    .card.blue {
+      background: #53869a;
+      color: white;
+    }
+
+    .card.light {
+      background: rgb(253, 160, 160);
+    }
+
+    .card h2 {
+      font-size: 36px;
+    }
+
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: rgb(101, 108, 202);
+      padding: 40px;
+      margin: 30px 60px;
+      border-radius: 20px;
+    }
+
+    .stats h2 {
+      color: #181c22;
+    }
+
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+
+
+    .service-card {
+      flex: 1;
+      background: rgb(117, 147, 126);
+      padding: 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+
+    .achievements {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .achievement-card {
+      flex: 1;
+      background: #ed9d9f;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .achievement-card h3 {
+      color: #272b31;
+      margin-bottom: 10px;
+    }
+
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header>
+
+
+  </header>
+
+
+  <section class="hero">
+    <div>
+      <h1>Unleash Your Inner Champion.<br>Play for India.</h1>
+      <p>
+        Under the Ministry of Youth Affairs & Sports, Government of India.<br>
+        Building world-class badminton players for global success.
+      </p>
+
+    </div>
+  </section>
+
+
+  <section class="about">
+    <p>
+      The National Badminton Excellence Centre nurtures talent from grassroots
+      to Olympic level. Through structured training, sports science, and
+      international exposure, we prepare athletes to represent India proudly.
+    </p>
+  </section>
+
+
+  <section class="cards">
+    <div class="card dark">
+      <h3>International Courts</h3>
+      <p>World-class indoor courts with BWF-approved flooring & lighting.</p>
+    </div>
+
+    <div class="card blue">
+      <h3>Elite Coaching</h3>
+      <p>BWF certified coaches, Olympians & international trainers.</p>
+    </div>
+
+    <div class="card light">
+      <h2>150+</h2>
+      <p>International Medals</p>
+    </div>
+  </section>
+
+
+  <section class="stats">
+    <div>
+      <h2>25,000+</h2>
+      <p>Training Hours</p>
+    </div>
+    <div>
+      <h2>96%</h2>
+      <p>Player Retention</p>
+    </div>
+    <div>
+      <h2>3,000+</h2>
+      <p>Active Players</p>
+    </div>
+    <div>
+      <h2>100+</h2>
+      <p>National Tournaments</p>
+    </div>
+  </section>
+
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Our Programs</h3>
+      <p>
+        Khelo India, SAI residential training, junior development,
+        elite performance programs, and Olympic preparation pathways.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h4>Elite Performance</h4>
+      <p>Advanced tactical, technical & physical training.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>Sports Science</h4>
+      <p>Strength, recovery, injury prevention & mental conditioning.</p>
+    </div>
+  </section>
+
+
+  <section class="achievements">
+    <div class="achievement-card">
+      <h3>🏆 Olympic Achievements</h3>
+      <p>India’s first Olympic medal in badminton (PV Sindhu).</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🥇 World Championships</h3>
+      <p>Multiple medals at BWF World Championships.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🇮🇳 Thomas & Uber Cup</h3>
+      <p>Historic Thomas Cup victory & consistent Uber Cup performances.</p>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© Ministry of Youth Affairs & Sports | National Badminton Excellence Centre</p>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      $(".btn").hover(
+        function () { $(this).css("opacity", "0.8"); },
+        function () { $(this).css("opacity", "1"); }
+      );
+
+      $(".service-card, .achievement-card").click(function () {
+        alert("More details will be updated soon!");
+      });
+    });
+  </script>
+
+</body>
+
+</html>

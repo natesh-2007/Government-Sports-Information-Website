@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>National Hockey Excellence Centre</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #fff;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .btn {
+            padding: 10px 22px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background: #1f2933;
+            color: #fff;
+        }
+
+        .btn.dark {
+            background: #000;
+        }
+
+        .hero {
+            height: 430px;
+            margin: 30px;
+            border-radius: 25px;
+            background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)),
+                url("https://images.indianexpress.com/2025/12/india-jr-hockey-pti-2.jpg?w=1200");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 40px 120px;
+            font-size: 18px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            padding: 20px 60px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .card.dark {
+            background: #48606a;
+            color: #fff;
+        }
+
+        .card.gray {
+            background: #51777e;
+            color: #fff;
+        }
+
+        .card.light {
+            background: #557585;
+        }
+
+        .card h2 {
+            font-size: 36px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            background: #886b90;
+            padding: 40px;
+            margin: 30px 60px;
+            border-radius: 20px;
+        }
+
+        .services {
+            display: flex;
+            gap: 20px;
+            padding: 40px 60px;
+        }
+
+        .service-text {
+            flex: 2;
+        }
+
+        .service-card {
+            flex: 1;
+            background: #7a95ba;
+            padding: 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .achievements {
+            display: flex;
+            gap: 20px;
+            padding: 40px 60px;
+        }
+
+        .achievement-card {
+            flex: 1;
+            background: #54729a;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <section class="hero">
+        <div>
+            <h1>Pride of India.<br>Power of Hockey.</h1>
+            <p>Under Ministry of Youth Affairs & Sports, Government of India</p>
+
+        </div>
+    </section>
+
+    <section class="about">
+        <p>
+            The National Hockey Excellence Centre develops world-class hockey players
+            through structured grassroots programs, elite coaching, and international exposure.
+        </p>
+    </section>
+
+    <section class="cards">
+        <div class="card dark">
+            <h3>Elite Turf Training</h3>
+            <p>International-standard astro-turf facilities.</p>
+        </div>
+        <div class="card gray">
+            <h3>International Coaching</h3>
+            <p>Olympic & World Cup level coaching staff.</p>
+        </div>
+        <div class="card light">
+            <h2>8</h2>
+            <p>Olympic Gold Medals</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>10,000+</h2>
+            <p>Players Trained</p>
+        </div>
+        <div>
+            <h2>95%</h2>
+            <p>Success Rate</p>
+        </div>
+        <div>
+            <h2>500+</h2>
+            <p>International Matches</p>
+        </div>
+        <div>
+            <h2>120+</h2>
+            <p>Medals</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Hockey Development Programs</h3>
+            <p>
+                Khelo India Hockey, SAI Centres, junior & senior national camps,
+                Olympic preparation pathways.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h4>High Performance Training</h4>
+            <p>Speed, stamina, skills & match tactics.</p>
+        </div>
+
+        <div class="service-card">
+            <h4>Sports Science Support</h4>
+            <p>Fitness, recovery & injury prevention.</p>
+        </div>
+    </section>
+
+    <section class="achievements">
+        <div class="achievement-card">
+            <h3>🏆 Olympic Games</h3>
+            <p>India – most successful team in Olympic hockey history.</p>
+        </div>
+        <div class="achievement-card">
+            <h3>🥇 World Cup & Asia Cup</h3>
+            <p>Multiple world & continental titles.</p>
+        </div>
+        <div class="achievement-card">
+            <h3>🇮🇳 Commonwealth Games</h3>
+            <p>Consistent podium finishes.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Ministry of Youth Affairs & Sports | National Hockey Excellence Centre</p>
+    </footer>
+
+    <script>
+        $(function () {
+            $(".service-card,.achievement-card").click(function () {
+                alert("More details coming soon!");
+            });
+        });
+    </script>
+
+</body>
+
+</html>

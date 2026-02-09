@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>India Sporting Achievements</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #eef2f3, #d9e4f5);
+        }
+
+        header {
+            background: #5b494b;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        .achievement {
+            display: none;
+            background: #bba1a1;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .achievement:hover {
+            transform: scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .achievement-text {
+            flex: 1;
+        }
+
+        .achievement-text h2 {
+            color: #0b1c2d;
+            margin-bottom: 10px;
+        }
+
+        .achievement-text p {
+            color: #333;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .achievement img {
+            width: 320px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        footer {
+            background: #0b1c2d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        @media (max-width: 768px) {
+            .achievement {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .achievement img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🏆 India’s Sporting Achievements</h1>
+        <p>Historic Performances & Global Milestones</p>
+    </header>
+
+    <div class="container">
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Neeraj Chopra – Athletics</h2>
+                <p>
+                    Became the first Indian to cross the 90-meter barrier in javelin throw
+                    with a massive throw of 90.23m at the Doha Diamond League.<br>
+                    “Neeraj Chopra won India’s first-ever Olympic gold medal in athletics by securing the gold in men’s
+                    javelin throw at Tokyo Olympics 2020 with a throw of 87.58 metres.”
+                </p>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0i0-ZYPxUWtqgw7a-HGxJYfr_K5J0HYQGAQ&s"
+                alt="Neeraj Chopra">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>D. Gukesh – Chess</h2>
+                <p>
+                    Dommaraju Gukesh is one of India’s youngest and most talented chess players. He became a Grandmaster
+                    (GM) in 2019 at the age of 12 years, 7 months, and 17 days, making him the second-youngest
+                    Grandmaster in chess history. Known for his fearless and aggressive playing style,
+                    <br> Gukesh represents the new generation of Indian chess excellence and has competed successfully
+                    at top international tournaments.
+                </p>
+            </div>
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEhIVFRUVFxcVFxcVGBgVFxUVFxgXFxYWGBYYHyggGBolHRUVIjEhJSkrLi4uFyAzODMtNygtLisBCgoKDg0OGhAQGi0gHx4tLS0tLTArLS0rLSstLS0rLS0tLS0tLS0wLS0tKy0uLS0tKystLSstLS01LS0tLS0tLf/AABEIAMIBAwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAGAAECBAUDBwj/xABDEAACAQIDBQYCCAQFAwQDAAABAgMAEQQSIQUGMUFREyJhcYGRMqEHFEJSkrHR8CNicsEVFlOC4aKy8TNDwtIXJGP/xAAZAQADAQEBAAAAAAAAAAAAAAAAAQIDBAX/xAAoEQADAAICAgIBAwUBAAAAAAAAAQIDERIhMUETUQQiYXEyocHR8BT/2gAMAwEAAhEDEQA/ABJa7Ia4A1MGugzLiPXZZaoK9TElAF7tqYzVSMlR7SgC08tVpHqDSVyd6AH7Uggg2I1FEez95IyuWXQ/I0Ks1cWNLYBri944I1tGbnkBQ/gdvZXLyC9z7CsZq5tT2MN4d4MO2rWFWDtTCNxy152wrS2bgYyf4hP9Kg366902pO9AlsjvO0Rcdnb0rCIoubY0OoIOc3IUFiQvLMLaeZtxqjidjZbAxkG5uQ4YjoLC+tZu0yuLBwiokVt47ZaqFZWOU6XI59Db86zZMKwvcaj8utNNMWjpsWTLKpr1jZ+KBCi3rXkOFkyuD0NGuD3njUAE61csQf42wS9BW8+JUxHyq1JvXGy2JFD28W0Y3Q5Teqb6AD6QpUhWQxGnApjTigCQFK1OKemBG1bW7u8EmFJsMyHivj1FY9qe1HgAq21vm8ylUTJfiSbn0oXFNapAU97AVqVSpUAb96klybDUmuZrd3ewuVHxDD4e4ni55+lMRc2Nuz2gLSvkA421t4edXf8ALuF/1JD6V3xE3ZxrGONrt4seNZrY01nyY9HZ93sNylcegrhJu5FynPqtD28e8Tx3SPQ828fChkbx4r/Wb5U9sQeSbuH7MyHzuKzcbsmWPUrcdVNxQ0d48QRYyH8vyrl/mDED/wBxve9GwNgmubVjx7Ze/fAPW2hrUWQMARwNUnsBzXM1MmoWvQB3wcqxkSOua17Dle3E+vKrGFySN3c4JJ1Fxr97QE8TwFVtooAoFiAov62PHx1qvgpHD/G66XKRk2C8+OjGsq7LQU4WFUsjtK3Mlri/v3R+enGrGMKkZmzgf1poLW072lugI4ViPtBTqCUUcWZ4+94d8aa35iqkzNibXkugPBCXFtAeAKg+w8KgrZ2xuMhuVQsV4HRcrHXiut/MaiqcKjIcwzITcWvdNbcTw9fLWrGP7KNLLdLWF1sPU5QPmDWTJi1V7JIDcDXlfp+YsaaEzrtPA9nYg3VtVI6frWea08NP2l0Y6EXUNr3h91uVxyrOdbG1aJ7JaI3piaVKmIakKVJaAEacUjSFAEhT3phSpgTFOKiKkKAJCnFMKkKAHpUqemBuAUSYba8IaHCgMBGA7G2hcjMS33QLj3rJ2NgGmLkEBY1zsWva3TTmdaq7CeJ3e86rJIb2mvHfUmwY906+PIUqfQgn2qzXzcVPBgbqfUVjYrE5RVDebaLRMsSGxSxYg3DPa2pHxC3/AHVl/wCL9pZSLMenA/pUaGZW15yzm/U1RvXbGDvGuFDBEr0iaiaV6AEa1djzXBXpqPI1lWqxgZcrg+h8jTXkDdpl4jzFMTTZtR5irENtF/4ba28vGw+dregqnLOSi8LWAPUnic2uv9qtthyym3Phr8/GqWHwJZwgubngOXnWTei9bOIxK3uUBA5Cyj1t/wCauYfajkZEYIOFkz/qfetvFbmBVBDHNa9v7UNyYZonysov5frWc3NeDSsVT5OsuFLHS5txBJPsLa/u9UpYCpsRw8KtMx1JNhbqdfIcKrwyHXu5ul/0qtkaO+FkYsunBhewtztc0p/iPma4mV2OXQfvhVvsjxbMBbpe9UmJor01OaVWSRp0pU6UAM1Kk/GkKAJCnFRqVMCQpxTCpCgBxUqjUhQA9Kmp6APScLgzFhI4LWkxJzP1CcgfS3uazd5dkRMuUKLAWHpRLBeV5MR9kdxB0/Y/OsXaUlzrUtgedYvZbr8LkgcA3IdBS2NAzOzEWCKSfM6D+9FGPQWNYeIkEUDdZDw8Bp7UITMObUk1yHHWpsagaQy0uHANyQR15etdoYRmOWxBBPlVBW5X0vrV/NewVhe3zHlTEyk97m9JaZjrTikM1sNNmXxFEm5zEO7IcsoC5XFrotznZb8Doov0JHOguN7WIoi3Wx6pOpY2Vx2bH7uYgq3kGC38L0sqdQ0jX8e1OWWzX243byGVWuRYSHLlvmNg9rcSTYkaE0f7J2Rh8LCpZQNAS1hcsRrrQ7iouwzIAO8Iyw42aKTMAp+7Ytx148eRbtIpiIh3uVxauJW+CO+4XyNoDNs7z4UyFWV0A5m1j5AHWs4YbCYpu7Kt+t/zFctsYCaEkCJZY73F9WHUE2NxWQmymlJbsEjA5i4b5UuvIv1eDS2huhJ8Kd4ciCNelcYt3ezFm0Pj41r5p8NhlcXZr2AP978aFZJxO5OIkkLE8ASF8gFFqJp0K5mX4K21sOqOACDYcRrrfh++tVWlJFqOdnbhZtTcKQCNb8heqG3NyZYiDH3geVehEalHn2+2CNNRjsnceVyS9rdKw94tknDS5Dw5VbnRJlU601JakBPSFJqQoAlTitzdbYP1lrsSEGnma1N5N2UjsIQc3Tjeq09bAERUgK1sLu1iXa2S3ieFbmw9yZjIrSWUBgbcbgGjTAE5sOyWzKRfhUBXsO1dzFmUXB7pJ005V5dtvZ/1eZo73tw8qbWgM+lSpVIHre08SsQaJGVuzNrqCBIp1uVJNm16/nQ9PiA2o51mNjjc3Op1PiTXIYi1+nEf3H761AHHbOIsKGdr4jMwXkoC/rV3auJvWJK1yTQAgaVRrrhMO0jrGguzGw/Mk+AAJ9KQyIrSi2Pi1s4w09vCN9flRfu3iMHgmytFIJDp9YlQqCeiX+AfM9TRcu0xfRuPA8jTEeRLu/jDqMLP6xsPzFU8Rh3jbLIjI3R1Kn2Ne84PFhhr+z+lZ+39kjEZe8LC+ZGUMrDyPAjr40AeN4LByzNkijZ26KL2HUngB50Q7J3NxBOaR0jQaGxzseoA4et6LsXh0wuGCQxqhkcCwvqSbani3rXPG4hl0zXAsPHzoAtyhPqs2pZkMSBmN2ym9zfgCcp1qhs3a5KZL/CTY34iqUe0wExEZ+2sbjzjZr/9w9qHMNjLt3TYf36Vz3Ke0dePI1pnokU4cd6ueFRpJbKAFWxtw43t+RoeXbHZxZzqb2A6msjHbyTOf4YynhdSb+RrlnHTZ21nlI9S2vs+8FgQSLNbyIv8r0PphkVhlAzOQB5nn5ULwb24gFY59FtxHE+Z4VuYPCTYgGdCQousfLNyZx4fZHrWmPDVWk/Blk/IhS9eT0HD4qNrIrC6i1RsovmN7DnQDhN3sQhLLIwPE686svszFk/+qSOfSvWPLCnB7QBdlW2leV774lnxLAjQHTxoi/w3FYfNJnvfiDQRtTEtJIS3GprwBSp040qZeNZjHekKT0hQB6JuGo7AW45jf3o12ds9cuZxdvHiK8k3Y2+cKxBF0OviDW/jd/TcdkunO+ntWipaA9NSFBwAsDXeGxta3D9K8em32nJ7tgvQ660Q7A30QRkyPZ7WI/SntAeh4naMYBW+trWrw/e6XNiXOnLhy8KhtrbTyzM6uwB0GpGlZLG9S2BpYXZwZAx50q38Hs85F15ClXQsS0Yu2CD4o3411fEXA1/dqyzU1a7KPGuI2K+KkuaqGu0tcTSGKjr6K9llpXxJNkjGQfzO1iR5AAE/1ChPY2yZMVII4wL8WY/Ci82Y17DsHZ31bDpFGUYLe5JK53JuTwPWhAbckKOLOoYHkwuD6GhHebADBr2sQ/g6B4+PZ34OnRddV9qIJcQ5BBVkYcNMynxzDQj2NY+O2gs0bI/Qhxx14eoNMCrsPbIa1j5VrT4vKL3ryvA4gwylL6BrDy5H2o5lxJkizL0tSApx7c7TFRpM4CISVvpd7WAv6k1e23Dfvr61gwbISXOshAvrrx42uKtQ4d4o8vaNKo+9pYf39b0AcdmYbtJH01WJ3HjlKFh+DOfQVh7Z2WyHPGDY6kdKJ92ZwuOw7EaGTIQekoMdvLv1c2tgexmkgYfAxy+KHVT7EVz5m5apHVgStOGA+BxzFlDWsDzHCtuQsuqSwsG5Mpv71Q2jswFiRcHr+tUjs1+xkxAf+HGVQE3HaOxtlTrbiTUzq+0W3WLyX3iaeTslSMva5K91QB4nz961hvPNABC0RjyAKF4WUcLeHjWJsFytyOLDU0T7u7N+sxuMSzEEWUcezPVTyNdWNcEcmS3b2Uv86yWsFtbxrpBvs4+IG/QcKzdt7rT4e7AdpGPtLxA/mXiPPhWFeteTIDHGb6GRCtiCaD5XuSepqNNSb2A1JaVIUgE1IUmpCgCQqYNcxUr0AdQaleuQNSvTAmTTxasPMVzJp4m7w8xQAeJiLADwFKp4fCd0acqavQOU83vUoviHr+Rp5BSw/wAXof0/vXmHUVpVpYfDtI6oguzkKo6kmwq0yA0d/R7sBVH1uQC7XEQPJeDPbqdQPDzoA2t092UwsRRiHdzmcjQG3BR1UePG5PhWrtHZmcaSyp/QQP7VcMir+wL/ADvXI4hPun8/y1oGCOM2bi4mtFinkB5MbkehoZ2tjXSWzCxYHMOVxz+Xzo03o2okcZbsy68CVNiP7g15vvDiEdkaNiwKnj8QN9QfHjSAoyyZnvz0/IUX7vY77JNBsa1o4DElW0pgHGMjCZZOS/F/Q2jH0sG/211mjFQ2XikmXKSNRYg8xwqqzMgMbHVDlv1A1RvVSL+N6BFHFyCJlkXijK481IYflRpv6DJEuNyBCtkcBs2hPdJNhwY2/wB1AG0m7rdbGi3am/8AhQ0eFQF4jJGJpGBCqqutwA2rWI1NrWB48oyTyWjTHXF7RU2Hu4MQRJjpBBC3wIT2bzebH4V+Z8BxofSiUSSHBxALFCufKOGZtF9lB/FRpvFJhJsLJP2iSxIdSjBrtwC3B468K8gkkLsWJOvC5Jso0VbnkBYelEQpWhVkdvbOmCmyEDjfhXoewcRliFwAaAsLDqNPGizZ04ygk6VZIWYee9Cu9mw8OyvIg7OUXIy6K5GpuvU8Lirf+IgC9D2M2q8hKouewuR7kgePGhACl6akKVUIakKVIUAO1Kk1NQBKnqNPQBMU96gKemA5NMjajzFMahekB6ThtvqqKLcBamoOjxIAA8Kau1Uc+jJmNQSS166YlKpO1cDOg29gYH6zOkWtjq1uIQanyvoL9SK9RASPQPmewVFvZEHABRawA62J0oB+jyNkklmdGCdkwDWtfvKSB4m1bz4gr/FmYIzaIg+wp4serEaU0BsYr6z8OHyKx4zSC/4FJufOuI3bxTrabHZze4HYqQD1uGDexFU4t5MOn33b7zfvhWph9siQX7ZUXoDr6k0gKO0t2sV2LxiaOXMpABujDTSxdmzC9tGPrQBj918ZAM0kDZR9pbSAeeQm3ma9ah2zhl0z3+fzqX+Y4ybRgsfajQwJg3RGJwOGnhVVdsqySFgsYRWn7SRweGUJHrz4a0M7R2c0DhScysudHsV7SMsyq4VtVBKNa/LXgQa9aXARy/FGFUlSyBiFfIzOoZBoRmdmtwJNzeumP2UrM8yRQS4gqqJ9bUyxooZ3aydSZCL8rADSkB5NBMRqDVnA7SbtiHN8y/Nb2+RPtW3t3d+ZnmnGGTCxRxq7KHDKXsAwiAubFrkDQBeNuFBiS/xUPiB76f3oA3Z27R1QfaZV9yB/ejHeTcyKbFLipSIYiCZ0He7R1tlMdhchhxNvs+N6GN3MPnxuHX/+qt+Dv/8Axr2LaeHsCdMzaX/ShgeTb7Y8FVjjjEMRICrYK0mQfG4HIZrAcsx9BqKOiHfls2MMY4QoqW/mYZ2P/Uo9KzIIqYI6wLYeeldWxWojX4RVLF4ixyrypQkIpY8aAO+1scbCJNWPHyqOFwjIjMWKnK2v2tR/0j5+VNsTZuInzTRwPKubICqs+oANu7w+IHgeNWsRijGTmsCNCMoe3mCdPMg+VCAGKVTEDW+E+xrnTEKkKVIUAO1Kk1NTAenpqcUASFKmp70ARamXjUip42NRU60ARmnNzSrjINTSrbsz6NXHx2JqpsbDrJiY0bgW1rX21FZz+/CsrYMmXFxn+eudmh6ftclIjkGgXQWoCnkLsWYkk9a9D2q2uvD98aEMbsds142BHRidPUDWgDItT3NWZ8HInFdOo1HyrgLUDJxyEaCtzZ20449SbdfGsEiqs06hjZ7jWxKkG4PCwv4a0Aeh4HeFTwHvW5htrqfiP7868pScAaG3rVuDaEg4GgR69HMDwoV3m2FgJny5G+sHUDDLeU9GZB3bacWt50PLtyZUIjBDtoDyW/P5G1FmyNofVY43gW7ywoZWOpeRB2bsSepQ+9Y5cqjo6MWF32Vd0d18RDi0nmieONVYqXyhg2gAZUZstwTzr0eRFIzuRlUFj5AXJ9hWFs/fa5AlTQ+FiKLI44cTGdAyMCCOeUjUfOonPsq/x+J83zYkzSyTtxldpPLMxIHoDb0rpJIEQsf/ACeQr2af6KsCblGlj8AwYD8QP51i7R+hxZGUjGNkHFezF78iGvbry51tzRhwZ5DAb6nidTXLHT3IQHjxPQV68fopiRTkbtSLixlyse6bEAKovntoTaw9CA7S3ZnwkpfEQNh1cnswe/3RwGdSwLW1Ivzpqk/AnLXk09095J8LGYoorxswZs4yXICgcTf7IPD3rbxG2sJjUaOVMs8ap2ebvmyhVYrIVBKWAuDwJPmMrAxLkDL3h7H51PZMfaYhFK5ASb/eYgEgX4W0FWvJJvYTY8LRju8ulCW9m7SqC8denR4EBLc6xtq4T+GwNbNbEeJmmFWdpR5ZXA61WrEY5pCmanFAEgKlanUVK1MCFae72ze3lCn4Rq3j0FZpox+jq2dj4/2ppdgEfYwqRAEAa3C2nlfrQ9/l2ITnN3QdADyNHsmDS97C9yePO+lY+2II+2GY6+Hka01sR51j9hMkjKNQDofClRVipog5sul+tKuhQYNoyN6ILOfHX5ChCJssynowPzo73tXVf6R8if8AigPHiz38q4GdB6ztBzlDXvoD8qyWe/hVjtlaCM31yjnrfyqiZKAOp68arfVYznd1FlHlr6U3aDkf35V2x0RWB78WHypoAWkxXe0GlWsPPbUd1hezKcrC4sbMNRoTWVltXeKSkMsPhNLRHJ0tpmP8xPHl7cNavYbCZQM3KqOLxBVQV9vCuEW1AdGuvzH/ABR4AMnwDjBpIgDNJIXa7KuWNVIXViB9q/rUtk7YWZexjGaSLWykEMjkXCngxVrXtyc2vagPaGLaYheCLoq3zaDmTzOp8NaeCRoyHjYqym6sNCCOYPWuXLg+Rb3pnRj/ACHj69HtOydgSTK0gjNlJBFwGJHMdQeI60TbLx6xgLa3I+BFP9Fit/h0DOWZmUMS2pOYBgbnjoRQ99LG8D4SbD9kqEurtJmHEKUC3twOra+FT/52ktPs1X5Sp6pdBzBtJSbE/wDNTxOM7MXBBXnzsOvlXjuyfpQhZsssbRDhnBzp66XHtRzs3baOAyOrqeYIYHwuNKxu6j+paNoxzfcvYSTIHtJHY9QPzFZW+GzPrWEkVVDOo7WIHnIgNh6gketU0xf1aQFT/BkIGS+sTnhb+U/I+HDai2sjm9ituvM05tb2Ksb1r0eFQ4LEyHMzgdANAKvRNPHJEUGZwwFjwIOhPhpfWiTezCiGdinwP318L/EPQ/mKE8ZtFoW7Ui9uHrpp716EtNJo86paemerxTjs6FdsY1wraaa0KJv0bc6pYze8upFrVvyRANY97yMfGq9Ska5J61GshjmnFMaQoA6qamTXJiBpcE8/Clmp7AdjW5uftHspcpNs3C/UcqwTe17G3C/K/S9c81GwPXLszhzJZBrl6nzrFn25G+JYE3yiwP8AMaCztmfLl7Q2+fvVWCSxvWivtCfgMJHUkm9NQodoN1pV1fLJz8WG29Kag35EW9qBdqJ3hbyo73jbRfM/kaDpnCyIx4KwJ8q886Q03YhbERRwAWdV1zaVpNsqCG/bSqLcgbmr8mwExkKT4OYxuo7wBy5hbgbcDQjtXCWkCBGzcDzufOhvXopSn7NCJIHkvEWKKLm/NuX61x2+/dtVzCYDs1yoCx5kAnU+X70pYrYOKn0igc+YCD3cgU99dhr6Ajs6qTKeVG8W4G0W0OHy+LSRe2jmrC/Rhj2+zEv9Un/1BqOc/Y+FfQAmbMpXmKUUEbjoa9M2Z9DUpYNiMQijpDdifDMwFvaiVPotwCDQSXse9mN9efgfKoeWUXOKmeJDCgcNacYORjZY3N+ByMQOlyBwr0jeDYzbNHaxStLhrgOj3Z4gT/6isdSuouPGiPd/YuHxEAkdzmLH4WHAWtpy/wCaVZomeQfDXLibWy95cLh8PHGkiqERECnUgIiqNB4KK8y+kUy7QxWeNlyCNYwTdebMxAtf7VvSjD/KaTTFIpQiKgLFjnOYkgALcchQ1tTBmCV4iwYrzHAggEH2NPHmi/Hsm8VQ+wHm3VlAujK/UDun58a0d2tzsW7M0TOGUXPY5rgDkWtYk62FutFm7Wx5MUZMrABLXv8AzXsAP9pop3ShmhSWLgUmbvDQPdEIsTx0/OsvyfyFjh+2vRpgwu6XpGNsLFdsjYea5kUEqxFj3eo5MD+9KKcFKrBQftWPrah3AYJpsfiJWcRCJ7G65i+dSBYAjQgE38a1sRhirRhWNozbTg2hArgy3Cpcfeuv5PSwcqjVevZz+kDDqcOsqi/Zv3v6XsPzy0NJuVDjML2iYllvZkOQZFKkiQOpNzzAsRwvrWjvfvJHhl7GdJCsyMRYa3+yQT4jhWBt+aRdlhoO0h7Kd0l7+Yk8CDYAZTcG3LhrXXytY5UvW2cdzPyPfekecTqoZgjZ1BIVspXMvJsp1W41tVuTZbLCJ5CEVrFQwIZw3wsBb4TY2bhpUMBkZ2aUs0YszKujEcwDyq7vntL69iTLGjBcqIq6XCxjKtreArt2cWjGIrYxW6uNihTESYZ1icqFc5eL2C5lBzJckDvAcbUU7ubEhiwqbUxOadIWCphyLEMsmU9qeaD4gvlfTSvQ5NprtTZOJm7IqGjmyhgD3o7sjj1VT5isbz61r70zSce/J4vtLYCxQhzPH2gLK8WoYFeIHJvOsnAyBZEZlDAHVWFwfMc6u4aKMTgyJ2yKWdowWGZLXPeUgga8Qa1ttz4KSOGXB4cYVziCgzPI4aMKO+c5IAVmAPOtXZPEobQ27LIFicJkjDKto1Hd6E2ueXGsVWsQbXsb2PA+Fa+OiWDGOk15oo5HU5e52mW17cct7+dUdoyRGTNAjIhJKq7ZyLE8/bjTl7QmuyziNrEDs1jTsiQ2UgkZrcTrqeV6ypGuSbWvrYfkKuyYwl1ZlBXukqO6CBxAtwvY1Hak0TyZ4YjChJshcvbXjc68/lQgZcx+xlijB7eMyAsHiF8wI6G1joR86yU51Yj7MTAuM6A5mVTlzLxIDcr9av4DDRzSsYkZI7E5WbORy+LnVx29E10jLjwpIvTURDDgadKVdfxI5+TNHarXVTf7poWxTWPhfWvaH3CwLrY7QfSw0QDh536fvS3ddzNmQ3MbxOGAuJ4zMBb7uml64tnTpnleC3jaIL2WcWFmymw9Rz1vRTuyJ8QDLInZot+8wsWPStLEYvB4YSGLC4dpV1i7GF17w+0xKrb0Nc9098Xh7Rp8HO7u2YZXGVR0CtqD40q5a6Ljjv8AUFMGIRoxGoEJ4gspAvzbLpmJ864YzbSYdljztK7cALkt5Bar7W2rDi1UtgJtCCAJpE4W45LVWw+3I8M7F8KY0a1srn5uy3rnqN/ydM5OP8BNgtrNYGVOzvwDtZj6cvLjWzhsWji4I97igTGYWHG5XSTEYaxPwFZw4NrEmS2UjXQda64PYmQWXHy/7oEv8pRWfx0jTnD+w5fHAfrQ/vdtS0DESAW4WNrnpWbitjyMNMeT4dkEHuJKyNpbjduuWTGtbjZVAH/dr61FJ+GVPFdrs892rtqd7hpSQdCCeXSvS/oajZsJIG5SBR4DIGA/C6fKsab6L4Cb/WiD4ItvY3Feh7r4SHA4aPDo2a2Z2c8XdjdmNvQeQFK3HBr/AAQ+bpPX9zE2a7Da0uHVBZsOJixW5Chgii/IFr6eFea757ekjxk8TRqrI5U2Frjip9VI1r3PBY2FSXy99u6SAb5QbgXtwuSaC9+dzMLtGcT55InChWy6BwD3Scy8Rci/S3SpwVMtV+2hZJqtz++wV+ibaMk2LkjsMnZM7NbUEMoUX6G7e1FO4eFkkxW0WkUKBMkQsLAlO1IPnkaMk+Iq3uTuzBs9ZFRmdpCCzsLmwGi3UDQanzJomwOLC3ATibnQ942AudNdFA9KjNU062vPRUTUykn4POtxoJPr20MO6i0UjEsVGY5pCYgWIvbLmNqN9mWeK0ilWzOt7Ze9G7KWW/EErf1q8QMxdYlVnsXNiC2XRbm2thpVlAGIL27vAXv51hcPJXJLT6NYpxOm/s85+lPZq9nDMZCxRwrBguq6nQDhwI6VzxWy5f8AAJWlUCSV3lICqoA7Wy2VQBqqA+Oa9FG8m7v1qdXzIsaqRlGhJN9S3rVabd6d8GuEbErlQ2Dc8n2VOuttNfCvRiEplN+Dkp06bXs8cwex2GKaFGGUx5iTwy5Mx9b1pJLGuFWNoYy3aSEuxKuzcsrDgoUDu69aN/8A8dHMGOKXQBfh1sPG9aE248LTCUujKGDGN7ujd3Kbi/r6V0O59MyWOvaMLYEMkux8UZsojGsbEgnNoeI4/Ztet/drbUOD2KHZFNlkUgm3aSZmULbqxsPWux3c/wD1lwn1hFiWXtAqrYWzZgnG9r11w+xFRMTEJ07PEENkYZhG4t3lueOgPmBXNUz6fe9mqVeGvR5VsrDpHiQZrd+OZGOUBe9EApsBYajlVbaGDK4XBPH8STTxs1hftM6SREg/y3tf7telPuXEYhEcSmj58xRS/lfpXSHdSFA4GJAEiqGFrjMqsocBr5Wsx1FbOo3tP/u/9kKL1po8x20rSEHLZi8rE2FjmCjQ89ATQ7ig1wDe2uXyubetezSblYbsBh/rC5Q+fNlGe/TNyFU03CwiyCT60bqwdQQpAYWtoeI0HtV/LBPwZPo89xWz2EagLqAgJ00NmuD6m1Ys8bDKrE5bkX4jjqQOdetSbn4Uo6HF6O2ZjZb38/Wp4ndbZ7RJEZR3PtD4j5knhr8qXzQP4L+jy6XAZW7hJGoDWIzDKLGx4XudKItgQdnCwdSsgJU3bWwP3bd3iOZ50UzbIwvZdgcYcmbPbJHe40Ava9tKoTbNwMauy4pySOACgMQNL6cfGrx54VJk3+PeuzAeHWlWM+02uaavT5I4NMPYcQ/329zXUYh7fG3uaVKuE6xoWOutWY2PWlSpMaJiZr/Efc0Kb2TMbgsx9TTUqzs0k67IxDjD6Ow8iamMZL/qP+I/rSpUV5CfByfGynjI/wCI/rXI4uT/AFH/ABGlSqWWczi5P9R/xGprjpf9V/xN+tPSpNDTEMfL/qv+Jv1rjJjZTxkf8R/WmpUaBsguNlH/ALj/AIj+taOzMdLc/wAR/wATfrSpVnkX6WXjf6kFuDxUmUd9vxGu4xD/AH29zSpVzM60RfEP99vc1XbEP95vc01KpZaORnb7ze5qJmb7x9zSpUgK0szX+I+5rkZW+8fc0qVSUR7ZvvH3Nc2lb7x9zSpUAcjK33j71wkka3E+9KlTRJVeQ9T71VlkbqfelSq0ZsqzSHqfeqTMeppUq3x+Uc+TwzPk4mlSpV6p5Z//2Q=="
+                alt="D Gukesh">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Women’s Cricket Team – ICC Women’s ODI World Cup 2025</h2>
+                <p>
+                    The ICC Women’s Cricket World Cup is the premier international tournament in women’s cricket,
+                    organized by the International Cricket Council (ICC). First held in 1973, it is one of the oldest
+                    world cups in cricket history.
+                    ,<br> The tournament is played in the One Day International (50-over) format, featuring top women’s
+                    national teams competing for the world title.
+                    Won their maiden World Cup title on home soil after defeating South Africa
+                    in the final.
+                </p>
+            </div>
+            <img src="https://media.cnn.com/api/v1/images/stellar/prod/ap25306708435416.jpg?c=original&q=w_860,c_fill"
+                alt="Women's Cricket Team">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Men’s Cricket Team – ICC Champions Trophy 2025</h2>
+                <p>
+                    The ICC Men’s Cricket World Cup is the most prestigious international tournament in men’s cricket,
+                    organized by the International Cricket Council (ICC). First held in 1975, the tournament is played
+                    in the One Day International (50-over) format, bringing together the world’s top national teams to
+                    compete for the world championship.
+                    Lifted the Champions Trophy for a record third time,
+                    remaining unbeaten throughout the tournament.
+                </p>
+            </div>
+            <img src="https://static01.nyt.com/images/2024/06/30/multimedia/30india-cricket-cjtl/30india-cricket-cjtl-articleLarge.jpg?quality=75&auto=webp&disable=upscale"
+                alt="Men's Cricket Team">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Rohan Bopanna – Tennis</h2>
+                <p>
+                    Rohan Bopanna is a renowned Indian professional tennis player, best known for his excellence in
+                    men’s doubles. He achieved the World No. 1 doubles ranking in 2024, becoming the oldest player to
+                    reach No. 1 in ATP doubles history. Bopanna has won multiple Grand Slam titles in doubles and mixed
+                    doubles and has been a key contributor to India’s success in international tennis
+                    Became the oldest man in the Open Era to win a Grand Slam title
+                    by winning the Australian Open men’s doubles at age 43.
+                </p>
+            </div>
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEA8PDxIQEBUQDxUVEBAVEBYVFRAPFRUWFhUSFRUYHSggGBolGxUVIT0hJSkrLi4uFx82ODMtODQtLisBCgoKDg0OGBAQGC4fICUtLS0tLy8tKy0xLS0tKy0tKy8tLS8tLS0tLTYtLi0tLS0rNS0rLSstLSstLS0tLS0tLf/AABEIAKgBLAMBIgACEQEDEQH/xAAcAAEBAAIDAQEAAAAAAAAAAAAAAQIFAwQHBgj/xABGEAABAwICBAkKAwYEBwAAAAABAAIRAwQSIQUGMVETFSJBU1RhcZEUFjJCgZKTlKHRB+HwQ1JiZILBI2NzsSQzorKz0vH/xAAaAQEAAwEBAQAAAAAAAAAAAAAAAQMEAgUG/8QALxEAAgEDAwMCBQIHAAAAAAAAAAECAxFRBBIhExQxIkEFMmGB8HGRI0JSocHR4f/aAAwDAQACEQMRAD8A8TRVFeVkRVEBFURARFUQBRVEFyKoiC5EVRARFUQXIqiICIqiAKKogIiqICKoiAiKoguRVEQXIqiIAiqKQRFUQgiKohIRFYQgiKwkICIrCQgIisJCAiKwiAiJCsICIrCQgIiqiAIrCQgIosoSEBiiyhCgMUWUKQgOe1tH1JwjIbXHZ3d6yNpPozs58/AhbXQFvWqNOGpSpU2E48RaCcpO0du3mXY0ta1xBouZVZ6xpkOBcQSexZ5VbSsXxpNx3WPm6lMtMFYLt39J7cOMgyDmC4wRtYSRmQTGUjtXWhXRd1cpkrOxEVhIXRBEhZQogJCLJEBAEhVEBIRVEBAqoiEFRREBUURAVFEQFRREBUURAVFEQFRREBUURAVFEQBERAVFFyW9B1R7KdNpe+o8NYwCS57jDWgbySAgNxqtc2zHV23VM1RVo4KYDQ7C4vaS7NwAMN2yDtW+0tp5jGspUODFFoPoSSXHIuL3cpxz5+xfS2/4MPZYVa9WsPKmsL2UgRwDAwguY50EuJaHDFkJOwjNeeV7ThWUG21Go8k4XD0nuqfvZb/p2LPOmpS3GqNSUY7TtNoHSNdrXvFJrKbjibTD9rgXPLcTSS5ziSZJJiAZWGnNRtJWbnCrbVXsbmK9Km+pRc2JDg8DIQfWAPYvtfw51UfUrDhGup+TgcNUe0tDOU6WcoDPIyewc2Z9is9LsqVGeTubUovYQ2qHscHPY9rDwQaZcByg5xyGERzqKc3ykuETVguG3yz8iyi/U2uGo2j9IscatJtOoTybqm0MqYu0gcsdjp9m1fn/AFz1LutFvbwsVKVQkUrhoIa4j1HD1HxnB9hOavUrmdxsfMoiLo4CIiAIiIAiIgCKogIiqICKoiAiKogIiqICIqiAiKogIiqICIqiAisIiAKKogC9x/ArVBrKXG1w2XvLm2gI9CkJa+qO12YB3A715JqnY0Li9taF1VFCjUqgVahMcnbhB9UujDJ2Sv1jompbtpto0n0SynyabGFuFlNuTWNA5gAB7FVUmlwyyC9zkDmuxNOEjDBbtkGZBHPkvlrD8PbFl35VTbAAkUBmxjzMncBn6MbfBXT2lRb1MQPIqDNpjYHYcjtDSCYjeVtG6z24pNLTlsBPJmBJgcwAzOzCNsZKdsrcEuaOLTVtZ020/KGl9MHCyg0Sx+HndRBAqxuIMbuddqz03ZvDWsqBo5LQ0sLAJya3MQJyEdy4bm6ddUXU+DY3EPXpioGbsdN2Ux6u3POF5pp3RN6+jVbSptuHAA1adrbHC0ztDi8bvQAJz2Rtpqb4+C+l05Ll2PYKjAcRxCG5HLIEc3etDp7QbNI2lW3q5U6lMhj9pbXyw1tonC4THPB3wvHKOv8AfW9A27qlRoEM4OrRxYANsOyc0jZBnuW1r/iO+rRFHktpimGhtNzhlHOYkDmjZCidVqPC5CpOTsmjzDTuhq9lXfbXLMD2bjLXsOyox3rNO/2bZC162enjjqGriLw/nLsURsAJ5lrFpg7xTMs4uLswiIujkIiIAiKoD3TzdtOhZ4BXzetOhZ7oW1RepZHz255NV5vWnQs8E837ToWe6FtVCEsiN0smr83rToWe6p5vWnQs8AtrCJZE7nk1Xm/adCzwCvm/adCzwC2islLDc8mqGgLToWe6FfN+06JnuhbMqJZDc8mt837Tome6nEFp0TPdWyBRLEbnk13EFp0LPdTzftOiZ7q2K19etUqPdTpHg2MyqVYBcXxmymDkIkS4g55AbSIdkdJyfuTzfteiZ7oQaAtOhZ7oXJStmNGwP3ufy3n+p0nwXDW0XbuzNNgMekwcG8dz2QR7Cuecfn7HV1/U/wA+5lxBadCz3Qh0BadCz3Qulc+U2wa6hUFdmNrXU67jLA4hoIqhpdE7S7FtnYrX1kfQaXXVndUg0S57AytTAHPia6QO8BRvS88EqE38rv8Ac7Z1ftOhZ7oU83rXoWeAXLq3p+yviAyuKYh55bDiBp8FIw9vCiM88Lty2+kK1jSY7/iSakf4bTTgPIzPJJkiAc5Ebwq56inFN+S6npK05KPj7/4NCdBWYEmlTA3kALAaIsDsbQ95qW2v1vcllKkx1VzqbnU2uccUhjiGPDJaCSWdgIOa+ev6GkmPNQWtN4Pq06jXFu/k5fQFZI6yrLmNL+//AA9Cfw6jBpTr2f59Td1tG2AybTpvPMA2ZPeMoXZ0pc8DRogVBTDMOFrMnSBtmcgI9q+TGsF8OSLK5n/Rqf8Aqtjq/Z3VzWFa8pupMpGW03ggvqD0SAc8I29pjbmstSNfVTipRskbqT02ipyalub/ACxvdNVri5oW77kgFjmmowCIpkiRl62Qz2DPsXd0TZk1RXuQGRApU5zpjaAANjvq3M5OghfEClUJzhjj7on+y3OjqYpNFV8YiwEF0ktac8WHaSczuzE9no1KaglGJ5WmqupdvJuH1QWBjZpsOxrMnv3hp5hvd/dfIa06Wq1Gizs6rWAnCaVBjnl29hqDZ3DE4nbhC3FStRqtJeXYXZOxyzHzQ4SXPHNhDY7tq7NJlta0nVOCbb02t5bow1Xg5BkAl4k7GTJ5yNho8G3yeUHQr6NSibqjNJ1Xg6gIa7AXjC0VA0ngzJBh2eSw09+HwJNSxcGE7aL3HD3sfmR3HxC9A1ntDXo0BdYbKlJJpMjhKVMkCnSpwIbVJwyYJgOw7DPGwZNxYgYEh0YgYzDoylX0lGqmpIx6mc6LjODPNNW9V7tt0xtzQikMRqPJa4OGEhoBBM8otX3Hm7adCzwW1hIWilRjTVkYK+pnWkm+DVjV206FngFl5u2nQs8AtnCqssinc8mr83LToWeCeblp0LPBbVISw3PJqfNy06FngsvN606FnurawntQbnk4oVQhApOCSkqwogAREQBMSkJCAqiIgCqxlEFyytXot8scNhbWrB458QquM+0EO7nBbQrjtNEcLcsNJ7aZeRw2Jpcyoxu9ocDjjIOB3TIAiupJQi5vwvJZTW57MnFCyNI7j+f6lbXS1DgKgp0yxwLZLiYwnta0E/8AzsC1twa2ym6mz+LCXgdwdH13c6rpV41oKcOUyydHY2pM1GsVYsoupBrqlWu006VFphz3EQ4yfRDQSS45BXiLh3CrfkVzMstwT5PR7A39oc/Sd4Bd+zsWUy55LqlR4AfWeQXuA2DIANb/AAtAG3JduVZsvzI56m1Wh+5KdMNAa0BoGwAAAdwCGmJxECQCAYzg7RO7IKqSrCm4ZSaCSGtBO0gAEjbmVnCxBRBcqsLGUQHT0lfmza+7LG3DKbJdbuBh2wSHN2d5BAkyN2+0RrzonSDQX1DZ1OenWc1gPYHEljp757l8prlVLLC5MbWBp7nPa0/QryRzyBPNJH9Q2j2SPELHqI+o9bQS/hvj3P1NTo0HnFSrUqzo5EVGkj+oEkDuXz+l9BvNam+8u3cE1xc2kyg5zWYczLgMIy9ZwMrwOz0XcXD+DpMlwcMbnOa0MJiJJO2IyEnsX0GnNWK1O2biu7qp0tM0LzyZjcz6eAyB3Rmdiz8r3N9r+x6JQ1r0dc3FSnRbwj7UltB1SXGoIh1WkzJjiCSMMh0DkzMLO0ruqMFQlpxy4FrS1pBJIIac2giMl4W+hhOFj21ZH7Muh07G8oAnYMoXuNnTLKdNjjmym1p5sw0A5DuWjTR5bPP+IT9MY/U7MlM1ArC2HlDNCFZUxISI7VcKmNA5AZAfqFViUlQLmMKKx2K5KSDFVCogHsUlUlYoClTEsgqf1kgMUVlPBAY5qyqQFIQElWf1sSFVDSaswYMYGzHOZJ2kntKzCZKKIxjFKMVZINt+RCQqoF0BCqsLGUICsKIgKmf6hIUlAarWt5FncEGOS3OJHpt2jcvhaV+al1Wr1GNqijQe2m1zGwCAXEhsYQ4kHxX2mubosLnb6Lf/ACMXx2gbe1HBU3VsVarVplzGNL2sog4qjSRyS7CDsO4d2TUNJ84PV0CbhZZ/0epataPqWlBtN5YQGjFDYcahzc8kZZuJMdq1WteljTaTjaJ5s9nsIW+vL5uHETALcQByMLx/W7S5uazqbQSGuhsZy7ZGHnKzwakro3TTi7Pgx1Wshc6Qa5rRgY7hXgTAw7Bnvfhy716mZ3rS6p6D8koQ4DhKkOqndlyWTuaPqSt3C30o7Yni6mr1J8eEBKpJUVVhnAJSSqqgJKKp4IAAsvaFFVBJxY0Lj2rvcWDrFn8wE4s/mLP5gfZcdWGS3t6uDotKuIfoLvDRv8xZ/MBTiwdYs/mGp1YZHb1MHSLxu+iwNT2LYcWDp7P5hqHRY6ez+YanVhkdvVwa7GN/gsmvHNPgtgNGf59n8wPsnFn+fZ/MD7J1YZHb1cHQVXe4tHWLP5gfZOLR1iz+YH2TqwyO3qYOjAVXd4uHWLP5gfZTi9vWbL5gfZR1YZJ7epg6YRdzyBvWbL44+y7NfQFRjQ99W3Y0xDjUIBnZnhTrQyO3qP8AlNVChC73F7es2Xx/yTi9vWbP4/5J1YZHb1MHRQrvcXt61Z/H/JTi9nWbP4/5KerDJHb1MHSlJXe8gZ1my+P+ShsG9as/j/ko6sMjt6mDoyU9q73kDOs2Xx/yTi9nWbP4/wCSnqwyO3qYOjiWHDN3hbHi1nWbL4/5KcXt6zZfH/JOrDI7erg0GsOjjd276DHhhcWmYJBwuDoInsC+Y1G0QKb69WvDeCe5jieYMcQQ09pHgAvRKti1rXO8oszhaTAr5mBMbF5PpPWFrbQU+VjquNR5n0i7P+6874hNSiox9z2vg9OUJSc+EvH6sz1v1idWqcFRJJc7CwDaJMNDe3Yrqtq7c0dIMbdUH4WNxNrN5VLG0SJds2nZtkBfIaNvGMuqFarOBldj3xmcLXB2Q59i9p0Hp+wvOTSvLVrujrOfScewY2gO9hK50lOEFy7HfxCtVnL0xurNfobCf1KmLs+q7w0a3rNl8cfZZcXDmubP5gfZen1YZPC7epg1+MKgrv8AF46zZ/MD7K8XjrNn8wPso6sMk9vUwdCEwrv+QDrNn8wPsqLBvWbP5gfZOrDI7epg6Cq73F7es2fxx9k4uHWLT44+ydWGR29TB0lV3Bo4dYs/mB9leLh1iz+OPsnVhkdvUwfLEIqHI4rgsuYyqXLGPahKWFzJSVQ/sUCki4V8UkbvqmON6gXAck96uJYlyElSElSe9AC1ZGo4iJJG6TCwxoHILmYcoVgXFXhEBUUxKkhAJVCiFAVIQoAgBKsLHEspHPzoCSvHdOUOCuK1Lmp1HBvY2ZaPAhexk5rynXJkXtx2uafFjVn1K9KZt0MvW19DR8G7CXBri0HlOgwCdgJ2BcQAK9G/DahFGu87H1Q0A/wtz/7vot1fat2VaS+hTB/eYCwk7+TEqqNByimmaJ6uMJuLR8doDXapQAp3INZgENeD/iMG4z6Q+vevtqOn7R9IVuHpBuUy8AtJ9Ut2z2QvkdO6iQ11Szc50D/kuzJ34X/2Pivlbm0FJ1Njg5rmjlg8hxcZPrRGxdKdSnwzh0qVbmLsehee9twrWNbULCYNYjCASYnCc8PPOXcvqZXjl5RHB4x6owumBnhluW+J9gXr1F3JbP7onvhW0pud7mavTjC205JCsp+tiK4ziFlCgKSgKsgB+isQhQk4yqB7UCoPelyLELZWLmFchMb/ABWMpcbTENKYVm6TtVJKXG0xDR2rHCswd+ftVB3JcWOItTCuYHnUec96XJscUIGrlL+xC4pcWOM00wLkJKmIqBY48HaVkAsg47FQ47EFjABXCuRriNixDj2ILGMLEsK5MZ7ExJcWMMMb+9XB3rPFP3WLne1TcjajDBKoYssZ2ICd6CxMK8y16ZF7U7WMP/SPsvTSV5T+IAqNv6wfAyZgwmQWYBBnnO0d4Kz6h+k2aNetv6H3uqFlwdlbj99nCE/6nKH0IHsW4DVr9WhFnaD+Xp8/8IWzPsV0PlRnqczb+pjhXyut+r3DOFxTBdUa3DgPKaWCTs2g5zlu2SvrFiVEoqSsyKcnB3R45w8Un03DMuJnIgmYdBGUyBnnlIXrGh6pqW9vVP7Sixx7y0T9V5vrjaFl/VDRPC4XsA5y8RA/qBXpmjrY0aFGkTPB0mNnta0A/wCypox2to1aizjFnZwKIFc1pMZFQFFQgKrHaFA7b9FYQk4lQiKAJUVRAAiIgMhCQiICBERAgQg7JREIIAqAFEQkyhQBEQgyULURARQoiElOzbnuhQIiAEqSqiAtN8EcnH/DiDZ/qOQ715/rRo+1FYVCLplRsFwrw5teMgWilTGFxPKzyJ7SiLNXV2bdN8pstV9N06bKtKu9lIUnYmuc4NHLJLmicyQ4OPtXcuNdbFs/4rqhH7tNx+pAH1RFxGrJJIs7eMvUzX1/xDtx6FGs89uFg8ZP+y6rPxGE52xA7KwJ8MAVROrLJ0tPTwKmu1k+oyq+1e57ByahbTLm9xntK7tH8QLQmHMrt7cLSPo6foiIqsg9PA7tPXSwO2q5vfSqf2BW8tbllVgqU3Y2uEtdmARvzRFdTqOTszNXoxgk0c0p3oiuMwHYssPbCIhB/9k="
+                alt="Rohan Bopanna">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Men’s Hockey Team – Tokyo 2020 Olympics</h2>
+                <p>
+                    The Indian Men’s Hockey Team represents India in international field hockey competitions and is
+                    governed by Hockey India.
+                    <br>India is the most successful nation in Olympic hockey history, having won 8 Olympic gold medals.
+                    The team continues to be a strong force globally, with notable achievements in the Olympics, Asian
+                    Games, and World Cups.
+                    Won the bronze medal, ending a 41-year Olympic medal drought
+                    in Indian hockey.
+                </p>
+            </div>
+            <img src="https://thebridge.in/h-upload/2023/12/11/51676-indian-junior-mens-hockey-team.webp"
+                alt="Men's Hockey Team">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Women’s Ice Hockey Team – Asia Cup 2025</h2>
+                <p>
+                    The Indian Women’s Ice Hockey Team scripted history by winning a bronze medal at the Asia Cup 2025,
+                    marking India’s first podium finish in the tournament.
+                    Competing against stronger and more experienced teams, the Indian players showcased remarkable
+                    determination, resilience, and skill. This achievement is a significant step forward for ice hockey
+                    in India and serves as an inspiration for the growth of winter sports in the country.
+                    Secured a historic bronze medal, their first podium finish
+                    in the tournament.
+                </p>
+            </div>
+            <img src="https://static.toiimg.com/thumb/msid-122024048,width-1280,height-720,resizemode-4/122024048.jpg"
+                alt="Women's Ice Hockey">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>Men’s Compound Archery Team – World Championships 2025</h2>
+                <p>
+                    The Indian Men’s Compound Archery Team etched their name in history by winning India’s first-ever
+                    gold medal in the men’s compound team event at the World Archery Championships 2025.
+                    The team displayed outstanding precision, teamwork, and mental strength to overcome elite
+                    international opponents. This landmark achievement marks a new era for Indian archery and reinforces
+                    India’s position among the world’s top archery nations.
+
+                    Clinched India’s first-ever gold medal in the men’s compound
+                    team event at the World Archery Championships.
+                </p>
+            </div>
+            <img src="https://www.worldarchery.sport/sites/default/files/styles/header_desktop/public/2025-09/GWANGJU_CXTEAMFINAL_7SEP25_0163.jpg?h=433898a7&itok=btM-b-nX"
+                alt="Archery Team">
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-text">
+                <h2>India – Squash World Cup 2025</h2>
+                <p>
+                    India achieved a historic milestone by winning the Squash World Cup 2025, securing their maiden
+                    title in the prestigious international tournament.
+                    The Indian team delivered an exceptional performance by remaining unbeaten throughout the
+                    competition, defeating top-ranked nations with consistency and confidence.
+                    <br> This victory reflects the rapid growth of squash in India and highlights the country’s
+                    emergence as a strong force in world squash.
+                    India claimed their maiden Squash World Cup title by remaining
+                    unbeaten throughout the tournament.
+                </p>
+            </div>
+            <img src="https://www.orissapost.com/wp-content/uploads/2025/12/India.png" alt="Squash">
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 | India Sports Achievements | </p>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $(".achievement").each(function (index) {
+                $(this).delay(200 * index).fadeIn(800);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

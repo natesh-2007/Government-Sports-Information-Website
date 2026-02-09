@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>National Tennis Excellence Centre</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #fff;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .btn {
+            padding: 10px 22px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background: #0f766e;
+            color: #fff;
+        }
+
+        .hero {
+            height: 430px;
+            margin: 30px;
+            border-radius: 25px;
+            background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+                url("https://www.atptour.com/-/media/images/news/2022/11/24/21/58/alcaraz-sinner-best-of-2022-grand-slam-matches.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            color: #73a9d1;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 40px 120px;
+            font-size: 18px;
+        }
+
+        .cards,
+        .stats,
+        .services,
+        .achievements {
+            display: flex;
+            gap: 20px;
+            padding: 40px 60px;
+        }
+
+        .card,
+        .service-card,
+        .achievement-card {
+            flex: 1;
+            background: #76a5b1;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background: #333636;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <section class="hero">
+        <div>
+            <h1>Serve Strong.<br>Win for India.</h1>
+            <p>Under Ministry of Youth Affairs & Sports, Government of India</p>
+
+        </div>
+    </section>
+
+    <section class="about">
+        <p>
+            The National Tennis Excellence Centre develops Indian tennis talent
+            through high-performance coaching, international exposure, and
+            structured athlete pathways.
+        </p>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>International Courts</h3>
+            <p>Hard, clay & grass court training.</p>
+        </div>
+        <div class="card">
+            <h3>Elite Coaching</h3>
+            <p>ATP & WTA certified coaches.</p>
+        </div>
+        <div class="card">
+            <h2>40+</h2>
+            <p>International Titles</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h2>6,000+</h2>
+            <p>Players Trained</p>
+        </div>
+        <div class="card">
+            <h2>85%</h2>
+            <p>Performance Growth</p>
+        </div>
+        <div class="card">
+            <h2>70+</h2>
+            <p>Global Events</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Junior Development</h3>
+            <p>Khelo India & grassroots programs.</p>
+        </div>
+        <div class="service-card">
+            <h3>Elite Performance</h3>
+            <p>Grand Slam & Olympic preparation.</p>
+        </div>
+    </section>
+
+    <section class="achievements">
+        <div class="achievement-card">
+            <h3>🏆 Asian Games</h3>
+            <p>Historic medals for India.</p>
+        </div>
+        <div class="achievement-card">
+            <h3>🎾 Davis Cup</h3>
+            <p>Strong international presence.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Ministry of Youth Affairs & Sports | National Tennis Excellence Centre</p>
+    </footer>
+
+    <script>
+        $(function () {
+            $(".service-card,.achievement-card").click(function () {
+                alert("More information coming soon!");
+            });
+        });
+    </script>
+
+</body>
+
+</html>

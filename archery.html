@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Archery Excellence Centre</title>
+
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      color: #222;
+    }
+
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #fff;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      background: #0b5ed7;
+      color: #fff;
+    }
+
+    .btn.dark {
+      background: #000;
+    }
+
+
+    .hero {
+      height: 430px;
+      margin: 30px;
+      border-radius: 25px;
+      background:
+        linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://static.vecteezy.com/system/resources/thumbnails/013/482/524/small/female-archer-silhouette-collection-free-vector.jpg");
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+
+
+    .about {
+      padding: 40px 120px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px 60px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .card.dark {
+      background: #0f172a;
+      color: #fff;
+    }
+
+    .card.blue {
+      background: #465a77;
+      color: #fff;
+    }
+
+    .card.light {
+      background: #a37878;
+    }
+
+    .card h2 {
+      font-size: 36px;
+    }
+
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: #b1d9e1;
+      padding: 40px;
+      margin: 30px 60px;
+      border-radius: 20px;
+    }
+
+    .stats h2 {
+      color: #0b5ed7;
+    }
+
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .service-text {
+      flex: 2;
+    }
+
+    .service-card {
+      flex: 1;
+      background: #fff;
+      padding: 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+
+    footer {
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+
+
+  <section class="hero">
+    <div>
+      <h1>Unleash Your Inner Focus.<br>Aim for the Nation.</h1>
+      <p>
+        Under the Ministry of Youth Affairs & Sports, Government of India.<br>
+        Building India’s future Olympic archers.
+      </p>
+
+    </div>
+  </section>
+
+
+  <section class="about">
+    <p>
+      At the National Archery Excellence Centre, we don’t just train archers —
+      we create champions. From grassroots talent to Olympic-level athletes,
+      we combine discipline, sports science, and India’s archery heritage.
+    </p>
+  </section>
+
+
+  <section class="cards">
+    <div class="card dark">
+      <h3>World-Class Ranges</h3>
+      <p>Indoor & outdoor Olympic-standard archery ranges with electronic scoring.</p>
+    </div>
+
+    <div class="card blue">
+      <h3>Elite Coaching</h3>
+      <p>AAI & SAI certified coaches, Olympians & international experts.</p>
+    </div>
+
+    <div class="card light">
+      <h2>300+</h2>
+      <p>Medals Won</p>
+    </div>
+  </section>
+
+
+  <section class="stats">
+    <div>
+      <h2>20,000+</h2>
+      <p>Training Hours</p>
+    </div>
+    <div>
+      <h2>95%</h2>
+      <p>Retention Rate</p>
+    </div>
+    <div>
+      <h2>2,000+</h2>
+      <p>Active Archers</p>
+    </div>
+    <div>
+      <h2>70+</h2>
+      <p>National Camps</p>
+    </div>
+  </section>
+
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Our Programs</h3>
+      <p>
+        Khelo India grassroots development, elite performance training,
+        equipment support, sports psychology, and Olympic preparation pathways.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h4>Elite Training</h4>
+      <p>High-performance coaching for national & international competitions.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>Sports Science</h4>
+      <p>Mental conditioning, biomechanics, nutrition & recovery support.</p>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© Ministry of Youth Affairs & Sports | National Archery Excellence Centre</p>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      $(".btn").hover(
+        function () { $(this).css("opacity", "0.8"); },
+        function () { $(this).css("opacity", "1"); }
+      );
+
+      $(".service-card").click(function () {
+        alert("More details will be available soon!");
+      });
+    });
+  </script>
+
+</body>
+
+</html>

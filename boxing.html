@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Boxing Excellence Centre</title>
+
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      color: #222;
+    }
+
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #fff;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      background: #dc2626;
+      color: white;
+    }
+
+    .btn.dark {
+      background: #000;
+    }
+
+
+    .hero {
+      height: 430px;
+      margin: 30px;
+      border-radius: 25px;
+      background:
+        linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+        url("https://www.shutterstock.com/image-photo/hanging-red-boxing-gloves-against-600nw-2619992285.jpg");
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+
+
+    .about {
+      padding: 40px 120px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px 60px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .card.dark {
+      background: #98d6e6;
+      color: rgb(13, 12, 12);
+    }
+
+    .card.red {
+      background: #9cf2d3;
+      color: rgb(43, 41, 41);
+    }
+
+    .card.light {
+      background: rgb(147, 228, 201);
+    }
+
+    .card h2 {
+      font-size: 36px;
+    }
+
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: rgb(214, 172, 172);
+      padding: 40px;
+      margin: 30px 60px;
+      border-radius: 20px;
+    }
+
+    .stats h2 {
+      color: #292323;
+    }
+
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .service-text {
+      flex: 2;
+    }
+
+    .service-card {
+      flex: 1;
+      background: rgb(142, 157, 211);
+      padding: 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+
+    .achievements {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .achievement-card {
+      flex: 1;
+      background: #a18989;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .achievement-card h3 {
+      color: #916c6c;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <section class="hero">
+    <div>
+      <h1>Unleash Your Inner Fighter.<br>Fight for India.</h1>
+      <p>
+        Under the Ministry of Youth Affairs & Sports, Government of India.<br>
+        Building world-class boxers for international glory.
+      </p>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <p>
+      The National Boxing Excellence Centre develops boxing talent across India
+      through structured grassroots programs, elite training pathways, and
+      Olympic-focused preparation supported by sports science and modern coaching.
+    </p>
+  </section>
+
+  <section class="cards">
+    <div class="card dark">
+      <h3>High-Performance Rings</h3>
+      <p>International-standard boxing rings and modern training facilities.</p>
+    </div>
+
+    <div class="card red">
+      <h3>Elite Coaching</h3>
+      <p>Certified national & international boxing coaches.</p>
+    </div>
+
+    <div class="card light">
+      <h2>200+</h2>
+      <p>International Medals</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div>
+      <h2>24,000+</h2>
+      <p>Training Hours</p>
+    </div>
+    <div>
+      <h2>95%</h2>
+      <p>Athlete Retention</p>
+    </div>
+    <div>
+      <h2>2,200+</h2>
+      <p>Registered Boxers</p>
+    </div>
+    <div>
+      <h2>90+</h2>
+      <p>National Events</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Our Programs</h3>
+      <p>
+        Khelo India Boxing Program, SAI residential academies,
+        elite performance units, and Olympic preparation pathways.
+      </p>
+
+    </div>
+
+    <div class="service-card">
+      <h4>Elite Performance</h4>
+      <p>Advanced technical, tactical & conditioning training.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>Sports Science</h4>
+      <p>Strength, endurance, recovery & injury prevention.</p>
+    </div>
+  </section>
+
+  <section class="achievements">
+    <div class="achievement-card">
+      <h3>🥊 Olympic Success</h3>
+      <p>Historic Olympic medals in boxing for India.</p>
+    </div>
+
+    <div class="achievement-card">s
+      <h3>🥇 World Championships</h3>
+      <p>Multiple medals at AIBA World Boxing Championships.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🇮🇳 Asian Games Glory</h3>
+      <p>Consistent podium finishes at Asian Games.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Ministry of Youth Affairs & Sports | National Boxing Excellence Centre</p>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      $(".btn").hover(
+        function () { $(this).css("opacity", "0.8"); },
+        function () { $(this).css("opacity", "1"); }
+      );
+
+      $(".service-card, .achievement-card").click(function () {
+        alert("More details will be available soon!");
+      });
+    });
+  </script>
+
+</body>
+
+</html>

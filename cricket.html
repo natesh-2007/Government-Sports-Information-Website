@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>National Cricket Excellence Centre</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f6f7fb;
+            color: #222;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #fff;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .btn {
+            padding: 10px 22px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background: #a9f3a1;
+            color: #fff;
+        }
+
+        .hero {
+            height: 430px;
+            margin: 30px;
+            border-radius: 25px;
+            background: linear-gradient(rgba(56, 44, 44, 0.45), rgba(0, 0, 0, .45)),
+                url("https://thebridge.in/h-upload/2025/11/03/63987-shafali-verma.webp");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 40px 120px;
+            font-size: 18px;
+        }
+
+        .cards,
+        .stats,
+        .services,
+        .achievements {
+            display: flex;
+            gap: 20px;
+            padding: 40px 60px;
+        }
+
+        .card,
+        .service-card,
+        .achievement-card {
+            flex: 1;
+            background: #7bb1b9;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background: #8492b6;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <section class="hero">
+        <div>
+            <h1>Play Bold.<br>Rule the Game.</h1>
+            <p>Under Ministry of Youth Affairs & Sports, Government of India</p>
+
+        </div>
+    </section>
+
+    <section class="about">
+        <p>
+            The National Cricket Excellence Centre nurtures cricketing excellence
+            from grassroots to international level using scientific training,
+            analytics, and world-class facilities.
+        </p>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Elite Grounds</h3>
+            <p>International-standard pitches.</p>
+        </div>
+        <div class="card">
+            <h3>Data Analytics</h3>
+            <p>Performance tracking & match analysis.</p>
+        </div>
+        <div class="card">
+            <h2>2</h2>
+            <p>World Cups</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h2>12,000+</h2>
+            <p>Players Trained</p>
+        </div>
+        <div class="card">
+            <h2>98%</h2>
+            <p>Success Rate</p>
+        </div>
+        <div class="card">
+            <h2>300+</h2>
+            <p>International Matches</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Youth Academies</h3>
+            <p>Khelo India & district programs.</p>
+        </div>
+        <div class="service-card">
+            <h3>High Performance Units</h3>
+            <p>Elite & international player development.</p>
+        </div>
+    </section>
+
+    <section class="achievements">
+        <div class="achievement-card">
+            <h3>🏆 ICC World Cups</h3>
+            <p>Multiple world titles across formats.</p>
+        </div>
+        <div class="achievement-card">
+            <h3>🇮🇳 Olympic & Global Impact</h3>
+            <p>Global dominance in modern cricket.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Ministry of Youth Affairs & Sports | National Cricket Excellence Centre</p>
+    </footer>
+
+    <script>
+        $(function () {
+            $(".service-card,.achievement-card").click(function () {
+                alert("Detailed information coming soon!");
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Chess Excellence Centre</title>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #222;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #fff;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      background: #1f2933;
+      color: rgb(225, 238, 161);
+    }
+
+    .btn.dark {
+      background: #000;
+    }
+
+    .hero {
+      height: 430px;
+      margin: 30px;
+      border-radius: 25px;
+      background:
+        linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+        url("https://assetsio.gnwcdn.com/chess-playing-hand.jpeg?width=1600&height=900&fit=crop&quality=100&format=png&enable=upscale&auto=webp");
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+
+    .about {
+      padding: 40px 120px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px 60px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .card.dark {
+      background: #7f90b3;
+      color: white;
+    }
+
+    .card.gray {
+      background: #7a90b3;
+      color: white;
+    }
+
+    .card.light {
+      background: #7f90b3;
+      color: white;
+      ;
+    }
+
+    .card h2 {
+      font-size: 36px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: rgb(131, 173, 161);
+      padding: 40px;
+      margin: 30px 60px;
+      border-radius: 20px;
+    }
+
+    .stats h2 {
+      color: #101213;
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .service-text {
+      flex: 2;
+    }
+
+    .service-card {
+      flex: 1;
+      background: rgb(201, 177, 177);
+      padding: 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .achievements {
+      display: flex;
+      gap: 20px;
+      padding: 40px 60px;
+    }
+
+    .achievement-card {
+      flex: 1;
+      background: #537e7f;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .achievement-card h3 {
+      color: #2a3232;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #363838;
+      color: rgb(242, 235, 235);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <section class="hero">
+    <div>
+      <h1>Think Ahead.<br>Play for India.</h1>
+      <p>
+        Under the Ministry of Youth Affairs & Sports, Government of India.<br>
+        Building world-class chess minds for global dominance.
+      </p>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <p>
+      The National Chess Excellence Centre nurtures strategic thinking and elite
+      chess talent across India through structured grassroots programs, grandmaster
+      mentorship, and international tournament exposure.
+    </p>
+  </section>
+
+  <section class="cards">
+    <div class="card dark">
+      <h3>Grandmaster Coaching</h3>
+      <p>Training by International Masters & Grandmasters.</p>
+    </div>
+
+    <div class="card gray">
+      <h3>AI & Game Analysis</h3>
+      <p>Advanced engine-based analysis and preparation.</p>
+    </div>
+
+    <div class="card light">
+      <h2>85+</h2>
+      <p>Grandmasters & IMs</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div>
+      <h2>30,000+</h2>
+      <p>Training Hours</p>
+    </div>
+    <div>
+      <h2>92%</h2>
+      <p>Player Retention</p>
+    </div>
+    <div>
+      <h2>5,000+</h2>
+      <p>Registered Players</p>
+    </div>
+    <div>
+      <h2>120+</h2>
+      <p>International Events</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Our Programs</h3>
+      <p>
+        Khelo India Chess Initiative, SAI academies, elite youth development,
+        and Olympic-level preparation with international exposure.
+      </p>
+
+    </div>
+
+    <div class="service-card">
+      <h4>Elite Preparation</h4>
+      <p>Opening theory, middlegame strategy & endgame mastery.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>Mental Conditioning</h4>
+      <p>Focus, decision-making & psychological resilience.</p>
+    </div>
+  </section>
+
+  <section class="achievements">
+    <div class="achievement-card">
+      <h3>♟ World Chess Olympiad</h3>
+      <p>Historic team & individual medals for India.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🏆 World Junior Titles</h3>
+      <p>Multiple world champions in junior categories.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3>🇮🇳 Asian & Commonwealth Success</h3>
+      <p>Consistent gold medals in Asian & Commonwealth events.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Ministry of Youth Affairs & Sports | National Chess Excellence Centre</p>
+  </footer>
+
+  <script>
+    $(document).ready(function () {
+      $(".btn").hover(
+        function () { $(this).css("opacity", "0.8"); },
+        function () { $(this).css("opacity", "1"); }
+      );
+
+      $(".service-card, .achievement-card").click(function () {
+        alert("Detailed information will be available soon!");
+      });
+    });
+  </script>
+
+</body>
+
+</html>
